@@ -1,0 +1,10 @@
+<!DOCTYPE html><html lang="pt-PT"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><title>VITALFORGE</title><link rel="stylesheet" href="css/style.css"/><link rel="stylesheet" href="css/animations.css"/><link rel="stylesheet" href="css/responsive.css"/></head><body>
+<header class="site-header" id="siteHeader"></header>
+<section class="hero" style="min-height:46vh;"><div class="container hero-content"><p class="eyebrow">Coleção</p><h1 class="h1" id="catTitle"></h1><div class="filter-group" style="margin-top:20px;"><a class="icon-btn" href="wellness.html">Men's Wellness</a><a class="icon-btn" href="sports-nutrition.html">Sports Nutrition</a><a class="icon-btn" href="performance.html">Performance Products</a></div></div></section>
+<section class="section"><div class="container"><div class="grid-4" id="catGrid"></div></div></section>
+<footer class="site-footer" id="siteFooter"></footer>
+<div class="overlay" id="searchOverlay" onclick="if(event.target===this)closeOverlays()"><div class="modal-panel"><div style="display:flex;justify-content:space-between;margin-bottom:16px;"><strong>Pesquisar</strong><button class="icon-btn" onclick="closeOverlays()">Fechar</button></div><input class="input" type="search" oninput="renderSearchResults(this.value)" style="width:100%;margin-bottom:16px;"/><div id="searchResults" style="display:grid;gap:10px;"></div></div></div>
+<div class="overlay" id="quickViewOverlay" onclick="if(event.target===this)closeOverlays()"></div>
+<script src="js/products.js"></script><script src="js/filters.js"></script><script src="js/cart.js"></script><script src="js/main.js"></script>
+<script>renderHeader("nutrition");renderFooter();catTitle.textContent=CATEGORIES["nutrition"].toUpperCase();catGrid.innerHTML=DEMO_PRODUCTS.filter(p=>p.category==="nutrition").map(renderProductCard).join("");document.querySelectorAll(".reveal").forEach(e=>e.classList.add("visible"));</script>
+</body></html>

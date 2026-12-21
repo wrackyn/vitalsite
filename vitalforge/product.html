@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produto — VITALFORGE</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">VITAL<span>FORGE</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="shop.html">Loja</a></li>
+        <li><a href="wellness.html">Bem-Estar</a></li>
+        <li><a href="sports-nutrition.html">Nutrição</a></li>
+        <li><a href="performance.html">Performance</a></li>
+        <li><a href="about.html">Sobre</a></li>
+        <li><a href="contact.html">Contacto</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="cart.html" class="icon-btn">🛒 <span class="cart-count">0</span></a>
+        <button class="mobile-toggle">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="product-detail" id="product-detail">
+    <div class="container">
+      <div class="product-detail-grid">
+        <div class="product-gallery reveal-left">
+          <img id="pd-image" src="" alt="">
+        </div>
+        <div class="product-detail-info reveal-right">
+          <div class="product-category" id="pd-category"></div>
+          <h1 id="pd-name">Produto</h1>
+          <div class="product-price" id="pd-price" style="font-size:1.45rem;margin:1.1rem 0;color:var(--silver)"></div>
+          <p id="pd-desc" style="color:var(--silver);margin-bottom:1.6rem;line-height:1.7"></p>
+          <div class="qty-selector">
+            <button type="button" onclick="const q=document.getElementById('qty');q.textContent=Math.max(1,+q.textContent-1)">−</button>
+            <span id="qty">1</span>
+            <button type="button" onclick="document.getElementById('qty').textContent=+document.getElementById('qty').textContent+1">+</button>
+          </div>
+          <button class="btn btn-primary" style="width:100%;margin-top:0.5rem" id="add-detail-btn">
+            Adicionar ao carrinho (demo)
+          </button>
+          <p style="margin-top:1.6rem;font-size:0.82rem;color:var(--muted-blue)">Conteúdo exclusivamente de demonstração. Sem compras reais.</p>
+        </div>
+      </div>
+
+      <div class="section" style="padding-bottom:0">
+        <div class="section-header reveal">
+          <h2>Produtos relacionados</h2>
+        </div>
+        <div class="products-grid" id="related-grid"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="demo-notice">WEBSITE DE DEMONSTRAÇÃO — Todos os produtos e informações comerciais são ilustrativos.</p>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/filters.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.getElementById('add-detail-btn')?.addEventListener('click', function() {
+      const id = parseInt(new URLSearchParams(location.search).get('id'));
+      const qty = parseInt(document.getElementById('qty').textContent) || 1;
+      if (id) {
+        Cart.add(id, qty);
+        this.classList.add('added');
+        setTimeout(() => this.classList.remove('added'), 700);
+      }
+    });
+  </script>
+</body>
+</html>

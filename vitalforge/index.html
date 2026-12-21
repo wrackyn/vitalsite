@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VITALFORGE — Performance. Wellness. Quality.</title>
+  <meta name="description" content="Website de demonstração premium — VITALFORGE. Produtos genéricos de bem-estar e performance.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">VITAL<span>FORGE</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Início</a></li>
+        <li><a href="shop.html">Loja</a></li>
+        <li><a href="wellness.html">Bem-Estar</a></li>
+        <li><a href="sports-nutrition.html">Nutrição</a></li>
+        <li><a href="performance.html">Performance</a></li>
+        <li><a href="about.html">Sobre</a></li>
+        <li><a href="contact.html">Contacto</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="cart.html" class="icon-btn" aria-label="Carrinho">
+          🛒 <span class="cart-count">0</span>
+        </a>
+        <button class="mobile-toggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1550069152-e46c8ab27393?w=1800&q=85" alt="VITALFORGE Hero">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>DESCUBRA UM<br>NOVO PADRÃO.</h1>
+      <p>Explore as nossas coleções de produtos cuidadosamente selecionadas.</p>
+      <div class="btn-group">
+        <a href="shop.html" class="btn btn-primary">Explorar Coleção</a>
+        <a href="#categorias" class="btn btn-outline">Descobrir Mais</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="categorias">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>Coleções</h2>
+        <p>Três universos de produtos pensados para o dia a dia de performance e bem-estar.</p>
+      </div>
+      <div class="categories-grid">
+        <a href="wellness.html" class="category-card reveal delay-1">
+          <img src="https://images.unsplash.com/photo-1564278453360-c65eda0a200e?w=900&q=85" alt="Bem-Estar Masculino">
+          <div class="category-overlay">
+            <h3>Bem-Estar Masculino</h3>
+            <span class="btn btn-outline btn-sm">Explorar</span>
+          </div>
+        </a>
+        <a href="sports-nutrition.html" class="category-card reveal delay-2">
+          <img src="https://images.unsplash.com/photo-1704650311190-7eeb9c4f6e11?w=900&q=85" alt="Nutrição Desportiva">
+          <div class="category-overlay">
+            <h3>Nutrição Desportiva</h3>
+            <span class="btn btn-outline btn-sm">Explorar</span>
+          </div>
+        </a>
+        <a href="performance.html" class="category-card reveal delay-3">
+          <img src="https://images.unsplash.com/photo-1697273245376-08db19a03dc0?w=900&q=85" alt="Produtos de Performance">
+          <div class="category-overlay">
+            <h3>Produtos de Performance</h3>
+            <span class="btn btn-outline btn-sm">Explorar</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background:var(--dark-charcoal)">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>Produtos em Destaque</h2>
+        <p>Seleção de produtos de demonstração.</p>
+      </div>
+      <div class="products-grid" id="featured-grid"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="brand-section">
+        <div class="brand-image reveal-left">
+          <img src="https://images.unsplash.com/photo-1550069152-e46c8ab27393?w=1000&q=85" alt="Qualidade VITALFORGE">
+        </div>
+        <div class="brand-text reveal-right">
+          <h2>QUALIDADE EM CADA DETALHE.</h2>
+          <p>A VITALFORGE apresenta uma abordagem sofisticada e discreta a produtos de bem-estar e performance. Cada elemento visual e estrutural deste website de demonstração foi pensado para transmitir elegância, minimalismo e confiança internacional.</p>
+          <a href="about.html" class="btn btn-outline">Sobre a marca</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="newsletter">
+    <div class="container reveal">
+      <h2>Mantenha-se informado</h2>
+      <p style="color:var(--silver);margin-top:0.5rem">Receba novidades deste website de demonstração (sem envio real de emails).</p>
+      <form onsubmit="event.preventDefault();alert('Obrigado. Esta é apenas uma demonstração.');">
+        <input type="email" placeholder="O seu email" required>
+        <button type="submit" class="btn btn-primary">Subscrever</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="logo" style="margin-bottom:1rem">VITAL<span>FORGE</span></div>
+          <p style="color:var(--silver);font-size:0.9rem;max-width:280px">PERFORMANCE. WELLNESS. QUALITY.</p>
+        </div>
+        <div>
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="shop.html">Loja</a></li>
+            <li><a href="about.html">Sobre</a></li>
+            <li><a href="contact.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Categorias</h4>
+          <ul>
+            <li><a href="wellness.html">Bem-Estar Masculino</a></li>
+            <li><a href="sports-nutrition.html">Nutrição Desportiva</a></li>
+            <li><a href="performance.html">Performance</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Informação</h4>
+          <ul>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="cart.html">Carrinho</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 VITALFORGE — Website de Demonstração</span>
+        <span>Design & Prototipagem</span>
+      </div>
+      <p class="demo-notice">WEBSITE DE DEMONSTRAÇÃO — Todos os produtos e informações comerciais são ilustrativos.</p>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/filters.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
